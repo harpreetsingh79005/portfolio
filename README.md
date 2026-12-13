@@ -1,7 +1,10 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=30&pause=1200&color=A855F7&center=true&vCenter=true&width=560&lines=Hi+%F0%9F%91%8B+I'm+Ishaan+Saxena;Full+Stack+Developer;Data+Analytics+Enthusiast;Top+1%25+Hackathon+Finisher" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Harpreet%20Singh&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&textBg=false"/>
 
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Frontend+Developer;Data+Analyst;prompt+engineer;C%2B%2B+Programmer&font=Fira+Code&center=true&width=600&height=50&color=32CD32&vCenter=true&pause=1000&size=28" />
+</p>
 **B.Tech CSE (Big Data Analytics)** @ SRM Institute of Science and Technology
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harpreet-singh-b75759335/)
